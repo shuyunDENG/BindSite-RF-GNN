@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+
+# Large data files (download from source)
+data/coach420/
+data/binding_site_with_coords.csv
+data/binding_site_with_coords_stratified.csv
